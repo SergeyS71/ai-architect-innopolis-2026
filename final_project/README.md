@@ -51,18 +51,29 @@
 
 1. Клонируйте репозиторий и перейдите в директорию проекта:
    ```bash
-   git clone <URL_вашего_репозитория>
-   cd <папка_проекта>
+   git clone https://github.com/SergeyS71/ai-architect-innopolis-2026.git
+   cd ai-architect-innopolis-2026/final_project/
    ```
-2. Установите зависимости:
+2. Создайте и активируйте виртуальное окружение Python:
+   * **Для Linux / macOS:**
+     ```bash
+     python3 -m venv venv
+     source venv/bin/activate
+     ```
+   * **Для Windows:**
+     ```bash
+     python -m venv venv
+     venv\Scripts\activate
+     ```
+3. Установите зависимости:
    ```bash
    pip install -r requirements.txt
    ```
-3. Запустите веб-приложение Streamlit:
+4. Запустите веб-приложение Streamlit:
    ```bash
    streamlit run app.py
    ```
-4. Откройте в браузере адрес `http://localhost:8501`.
+5. Откройте в браузере адрес `http://localhost:8501`.
 
 ## Запуск в Docker
 
